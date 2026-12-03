@@ -4,7 +4,7 @@ licenselink = "https://github.com/jeandudey/jeandudey.github.io/blob/master/LICE
 description = "A two-column minimal theme for Hugo"
 
 [author]
-name = "Jean Pierre De Jesus DIAZ"
+name = "Jean-Pierre De Jesus DIAZ"
 homepage = "https://jeandudey.tech"
 
 [params]

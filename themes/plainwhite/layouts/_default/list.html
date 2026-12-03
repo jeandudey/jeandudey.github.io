@@ -1,37 +1,24 @@
 {{ define "main" }}
-{{- if .Title }}
-<h1 class="page-heading">{{ .Title }}</h1>
-{{- end }}
-
+<h1>{{ if .IsHome }}Posts{{ else }}{{ .Title }}{{ end }}</h1>
 {{ .Content }}
-
 {{- $pages := where .Site.RegularPages "Section" "posts" }}
-{{- if gt (len $pages) 0 }}
-<ul class="posts">
-  <li>
-    <h1 id="posts-label">posts</h1>
-  </li>
-
+{{- $dateFormat := default "Jan 2, 2006" .Site.Params.dateFormat }}
+<ul class="entries">
   {{- range $pages }}
-  <li>
-    <a class="post-link" href="{{ .RelPermalink }}">
-      <h2 class="post-title">{{ .Title }}</h2>
-    </a>
-    <div class="post-meta">
-      <ul class="post-categories">
-        {{- range .Params.tags }}
-        <li>{{ . }}</li>
-        {{- end }}
-      </ul>
-      <div class="post-date"><i class="icon-calendar"></i>{{ .Date.Format (default "Jan 2, 2006" .Site.Params.dateFormat) }}</div>
-    </div>
-    <div class="post">
+  <li class="entry dated">
+    <time class="meta" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format $dateFormat }}</time>
+    <div>
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
       {{- if .Site.Params.showExcerpts }}
-      {{ .Summary }}
+      {{- with .Description }}
+      <p>{{ . }}</p>
+      {{- end }}
+      {{- end }}
+      {{- with .Params.tags }}
+      <p class="meta">{{ delimit . ", " }}</p>
       {{- end }}
     </div>
   </li>
   {{- end }}
 </ul>
-{{- end }}
 {{ end }}

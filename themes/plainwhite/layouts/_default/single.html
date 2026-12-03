@@ -1,18 +1,12 @@
 {{ define "main" }}
-<div class="post-container">
-  <a class="post-link" href="{{ .RelPermalink }}">
-    <h2 class="post-title">{{ .Title }}</h2>
-  </a>
-  <div class="post-meta">
-    <ul class="post-categories">
-      {{- range .Params.tags }}
-      <li>{{ . }}</li>
-      {{- end }}
-    </ul>
-    <div class="post-date"><i class="icon-calendar"></i>{{ .Date.Format (default "Jan 2, 2006" .Site.Params.dateFormat) }}</div>
-  </div>
+<article>
+  <h1>{{ .Title }}</h1>
+  <p class="meta">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format (default "Jan 2, 2006" .Site.Params.dateFormat) }}</time>
+    {{- with .Params.tags }} / {{ delimit . ", " }}{{ end }}
+  </p>
   <div class="post">
     {{ .Content }}
   </div>
-</div>
+</article>
 {{ end }}

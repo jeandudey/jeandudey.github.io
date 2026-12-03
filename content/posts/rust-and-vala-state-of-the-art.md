@@ -1,6 +1,7 @@
 ---
 title: "Rust and Vala State of the Art"
 date: 2020-12-19
+description: "Checking if Vala and Rust can talk to each other, by generating Rust bindings for Granite."
 draft: false
 tags: ["rust", "vala", "ffi", "gui", "elementary"]
 ---
@@ -10,11 +11,10 @@ it provides a great user experience on Linux mainly using a combination
 of [Vala] and [GTK+] for the user applications. And with some curiosity
 I checked if Vala and Rust could talk to each other.
 
-<p align="center">
-  <img src="/img/elementary-look.png" alt="Elementary OS Screenshot"/>
-  <br/>
-  <i>Screenshot of my Elementary setup, default background</i>
-</p>
+<figure>
+  <img src="/img/elementary-look.png" alt="Elementary OS Screenshot" width="1370" height="767"/>
+  <figcaption>Screenshot of my Elementary setup, default background</figcaption>
+</figure>
 
 
 [Elementary OS]: https://elementary.io/
@@ -172,9 +172,9 @@ fn main() {
 With this beautiful result, that does nothing for now, but with some love
 aranite and other libraries could work with Rust in a future:
 
-<p align="center">
-  <img src="/img/radio-rs.png" alt="Elementary OS Screenshot"/>
-</p>
+<figure>
+  <img src="/img/radio-rs.png" alt="Elementary OS Screenshot" width="645" height="455"/>
+</figure>
 
 # Where's the code?
 

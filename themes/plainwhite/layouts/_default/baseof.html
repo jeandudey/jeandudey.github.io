@@ -6,12 +6,13 @@
 </head>
 
 <body>
-	<main class="container">
+	<div class="container">
 		{{- partial "sidebar.html" . -}}
-		<section class="content">
+		<main class="content">
 			{{- block "main" . }}{{- end }}
-		</section>
-	</main>
+		</main>
+		<footer>&copy; {{ now.Year }} {{ .Site.Params.name }}</footer>
+	</div>
 </body>
 
 </html>

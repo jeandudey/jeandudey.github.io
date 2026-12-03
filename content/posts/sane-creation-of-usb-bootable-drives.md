@@ -1,6 +1,7 @@
 ---
 title: "Sane creation of USB bootable drives"
 date: 2020-04-19
+description: "A small cookbook recipe for creating Linux bootable drives by hand, with some commands and some magic."
 draft: false
 tags: ["linux", "usb", "manual"]
 ---
@@ -22,13 +23,10 @@ all do, or - _coughs in paranoic_ - compile it yourself from the source code.
 Also, this is for the MBR partition scheme, GPT is too advanced for my 2011
 computer.
 
-<p align="center">
-  <img src="/img/usb.jpeg" alt="USB drive" width="500px" height="400px"/>
-  <br/>
-  <i>Photo of my small USB with some Rust</i>
-  <br/>
-  2020 (C) Me The Owner
-</p>
+<figure>
+  <img src="/img/usb.jpeg" alt="USB drive" width="1152" height="864"/>
+  <figcaption>Photo of my small USB with some Rust. 2020 (C) Me The Owner</figcaption>
+</figure>
 
 # Erasing parition table
 
