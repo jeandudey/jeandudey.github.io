@@ -1,6 +1,7 @@
-@import 'fonts';
-@import 'normalize';
-@import 'syntax';
+@use 'sass:color';
+@use 'fonts';
+@use 'normalize';
+@use 'syntax';
 
 $linkColor: #0A59B0;
 $mobileW: 768px;
@@ -258,6 +259,6 @@ main {
 		margin-right: 4px;
 	}
 	&:hover {
-		color: darken($linkColor, 15%);
+		color: color.adjust($linkColor, $lightness: -15%);
 	}
 }

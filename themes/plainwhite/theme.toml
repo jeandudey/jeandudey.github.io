@@ -8,4 +8,4 @@ name = "Jean Pierre De Jesus DIAZ"
 homepage = "https://jeandudey.tech"
 
 [params]
-minVersion = "0.100.0"
+minVersion = "0.158.0"
